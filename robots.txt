@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://Jhazanio.github.io/sitemap.xml
